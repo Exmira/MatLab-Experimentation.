@@ -1,0 +1,11 @@
+MONTE CARLO INTEGRATION RESULTS
+================================
+
+Function      : f(x) = x.^2
+Limits        : 1.0000 to 3.0000
+Number of points N = 20
+
+Estimated integral = 6.30000000
+Exact value        = 2.66666667
+Absolute error     = 3.63333333
+Percentage error   = 136.2500 %

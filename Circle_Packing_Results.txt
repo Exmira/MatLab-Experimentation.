@@ -1,0 +1,9 @@
+=== RANDOM CIRCLE PACKING IN SQUARE ===
+
+Square side length L         = 1.0
+Disc radius r                = 0.0500
+Number of discs placed       = 62
+Area of one disc             = 0.007854
+Total disc area              = 0.486947
+Packing fraction (filled)    = 0.4869 (48.69%)
+Voidage ε (unfilled fraction)= 0.5131 (51.31%)
